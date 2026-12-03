@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Brew House — Specialty Coffee & Café, Chandigarh</title>
+  <meta name="description" content="Specialty coffee, freshly baked food, and a space worth staying in. The Brew House, Sector 20C, Chandigarh." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       NAV
+  ═══════════════════════════════════ -->
+  <header class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-name">THE BREW HOUSE</span>
+      <span class="nav__logo-sub">Specialty Coffee · Chandigarh</span>
+    </div>
+    <nav class="nav__links">
+      <a href="#about">About Us</a>
+      <a href="#menu">Menu</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--amber">
+        📱 Order on WhatsApp
+      </a>
+      <a href="tel:+447700900182" class="nav__phone nav__phone--green" aria-label="Call us">✆</a>
+    </div>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+    <button class="nav__drawer-close" aria-label="Close menu">✕</button>
+    <a href="#about" class="nav__drawer-link">About Us</a>
+    <a href="#menu" class="nav__drawer-link">Menu</a>
+    <a href="#packages" class="nav__drawer-link">Packages</a>
+    <a href="#gallery" class="nav__drawer-link">Gallery</a>
+    <a href="#visit" class="nav__drawer-link">Visit Us</a>
+    <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--amber nav__drawer-cta">Order on WhatsApp</a>
+  </div>
+  <div class="nav__overlay" id="navOverlay"></div>
+
+  <!-- ═══════════════════════════════════
+       01 · HERO
+  ═══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="label"><span class="label__line"></span>CHANDIGARH'S FAVOURITE CAFÉ<span class="label__line"></span></p>
+      <h1>
+        Great Coffee.<br>
+        Great People.<br>
+        <em>Great Times.</em>
+      </h1>
+      <p class="hero__sub">Specialty brews, freshly baked bites, and a corner that feels like yours. Come in, stay a while.</p>
+      <div class="hero__actions">
+        <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--dark">
+          📱 Order on WhatsApp
+        </a>
+        <a href="tel:+447700900182" class="btn btn--outline">
+          📞 +44 7700 900 182
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__slider">
+      <div class="slider__track" id="sliderTrack">
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80&fit=crop" alt="Espresso being poured" loading="eager" />
+          <div class="slide__label">Espresso<br><em>Crafted with care</em></div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80&fit=crop" alt="Latte art" loading="eager" />
+          <div class="slide__label">Latte Art<br><em>Every cup tells a story</em></div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80&fit=crop" alt="Cosy café interior" loading="lazy" />
+          <div class="slide__label">Cosy Corner<br><em>Your second home</em></div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80&fit=crop" alt="Freshly baked food" loading="lazy" />
+          <div class="slide__label">Fresh Bakes<br><em>Made daily</em></div>
+        </div>
+      </div>
+      <button class="slider__btn slider__btn--prev" aria-label="Previous">&#8249;</button>
+      <button class="slider__btn slider__btn--next" aria-label="Next">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       02 · ABOUT + TRUST BADGES
+  ═══════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="about__image">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700&q=80&fit=crop" alt="The Brew House interior" loading="lazy" />
+    </div>
+    <div class="about__content">
+      <p class="label">ABOUT US</p>
+      <h2>Welcome to<br><span class="text-amber">The Brew House</span></h2>
+      <p>We're a specialty café built around one simple belief — a good cup of coffee and a warm seat can make any day better. From single-origin espressos to cold brews and freshly baked treats, everything here is made with intention.</p>
+      <p>Whether you're here to work, catch up with a friend, or just take a breath — you're in the right place.</p>
+      <div class="badges">
+        <div class="badge"><span class="badge__icon">☕</span><span>Specialty Beans</span></div>
+        <div class="badge"><span class="badge__icon">🧁</span><span>Fresh Bakes</span></div>
+        <div class="badge"><span class="badge__icon">🛋️</span><span>Cosy Space</span></div>
+        <div class="badge"><span class="badge__icon">⚡</span><span>Free Wi-Fi</span></div>
+        <div class="badge"><span class="badge__icon">⭐</span><span>5-Star Rated</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       03 · MENU / SERVICES
+  ═══════════════════════════════════ -->
+  <section class="menu" id="menu">
+    <div class="menu__header">
+      <p class="label label--center">OUR MENU</p>
+      <h2>Something for<br>every mood</h2>
+      <div class="section-rule"></div>
+    </div>
+
+    <div class="menu__grid">
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&q=80&fit=crop" alt="Espresso drinks" loading="lazy" />
+          <span class="menu-card__num">01</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>Espresso Bar</h3>
+          <p>Espresso, Americano, Cappuccino, Flat White and seasonal specials — all pulled fresh.</p>
+          <span class="menu-card__from">From ₹120</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80&fit=crop" alt="Cold brew coffee" loading="lazy" />
+          <span class="menu-card__num">02</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>Cold Brews</h3>
+          <p>Slow-brewed overnight for a smooth, low-acid cold coffee. Available iced, nitro or blended.</p>
+          <span class="menu-card__from">From ₹180</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=80&fit=crop" alt="Freshly baked pastries" loading="lazy" />
+          <span class="menu-card__num">03</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>Bakery & Bites</h3>
+          <p>Croissants, muffins, sandwiches and loaded toasts — baked fresh every morning.</p>
+          <span class="menu-card__from">From ₹90</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80&fit=crop" alt="All-day café food" loading="lazy" />
+          <span class="menu-card__num">04</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>All-Day Bites</h3>
+          <p>Pasta, loaded fries, salads and wraps — proper café food you can rely on any time.</p>
+          <span class="menu-card__from">From ₹220</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500&q=80&fit=crop" alt="Smoothies and teas" loading="lazy" />
+          <span class="menu-card__num">05</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>Teas & Smoothies</h3>
+          <p>Matcha latte, chai, herbal teas and fresh fruit smoothies for every preference.</p>
+          <span class="menu-card__from">From ₹100</span>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-card__img">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80&fit=crop" alt="Desserts" loading="lazy" />
+          <span class="menu-card__num">06</span>
+        </div>
+        <div class="menu-card__body">
+          <h3>Desserts</h3>
+          <p>Cheesecakes, brownies, waffles and seasonal sweet specials made in-house.</p>
+          <span class="menu-card__from">From ₹150</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu__cta">
+      <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--dark btn--lg">
+        View Full Menu on WhatsApp →
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       04 · PACKAGES / OFFERS
+  ═══════════════════════════════════ -->
+  <section class="packages" id="packages">
+    <div class="packages__left">
+      <p class="label label--light">PAYMENT METHODS</p>
+      <h2>Easy &amp; Quick<br>Payments</h2>
+      <div class="pay-grid">
+        <div class="pay-item"><span>💵</span><p>Cash</p><small>Pay at café</small></div>
+        <div class="pay-item"><span>📱</span><p>UPI / GPay</p><small>Fast &amp; Secure</small></div>
+        <div class="pay-item"><span>💳</span><p>Cards</p><small>Debit / Credit</small></div>
+        <div class="pay-item"><span>🔳</span><p>Scan &amp; Pay</p><small>QR at counter</small></div>
+      </div>
+    </div>
+
+    <div class="packages__right">
+      <p class="label label--light">SPECIAL PACKAGES</p>
+      <h2>Deals for Every<br>Occasion</h2>
+      <div class="pkg-grid">
+        <div class="pkg-card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=300&q=80&fit=crop" alt="Date package" loading="lazy" />
+          <div class="pkg-card__body">
+            <h4>Date Package</h4>
+            <p>2 coffees + 2 desserts + window seat reservation.</p>
+            <span class="pkg-price">₹699 <small>Onwards</small></span>
+          </div>
+        </div>
+        <div class="pkg-card">
+          <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=300&q=80&fit=crop" alt="Work from café package" loading="lazy" />
+          <div class="pkg-card__body">
+            <h4>Work Package</h4>
+            <p>Unlimited refills + snack + reserved desk for 4 hrs.</p>
+            <span class="pkg-price">₹499 <small>Onwards</small></span>
+          </div>
+        </div>
+        <div class="pkg-card">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&q=80&fit=crop" alt="Group package" loading="lazy" />
+          <div class="pkg-card__body">
+            <h4>Group Package</h4>
+            <p>5 drinks + sharing platter — perfect for get-togethers.</p>
+            <span class="pkg-price">₹1,299 <small>Onwards</small></span>
+          </div>
+        </div>
+      </div>
+      <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--amber btn--lg packages__btn">
+        View All Packages →
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       05 · GALLERY
+  ═══════════════════════════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__header">
+      <p class="label label--center">OUR GALLERY</p>
+      <h2>A glimpse inside</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80&fit=crop" alt="Café interior" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80&fit=crop" alt="Espresso pour" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80&fit=crop" alt="Latte art" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=80&fit=crop" alt="Cosy corner" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80&fit=crop" alt="Fresh bakes" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       06 · FAQ
+  ═══════════════════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="faq__image">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&q=80&fit=crop" alt="Cosy café corner" loading="lazy" />
+    </div>
+    <div class="faq__content">
+      <p class="label">FAQS</p>
+      <h2>Frequently Asked<br>Questions</h2>
+      <div class="section-rule"></div>
+
+      <div class="accordion">
+        <div class="accordion__item">
+          <button class="accordion__btn">
+            Do I need a reservation to visit? <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Walk-ins are always welcome! For groups of 5 or more, or for the work package, a WhatsApp booking in advance is recommended.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__btn">
+            Do you offer takeaway or delivery? <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Yes — takeaway is available for all menu items. For delivery, message us on WhatsApp and we'll arrange it for nearby areas.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__btn">
+            Is there a laptop / work-friendly area? <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Absolutely. We have a dedicated quiet zone with power sockets and free Wi-Fi. The work package gives you a reserved desk for 4 hours.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__btn">
+            What payment methods do you accept? <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Cash, all major debit/credit cards, UPI, Google Pay, PhonePe and QR scan at the counter.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__btn">
+            Where are you located? <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>We're in Sector 20C, Chandigarh. Use the map below or tap "Open in Google Maps" for directions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       07 · VISIT / MAP
+  ═══════════════════════════════════ -->
+  <section class="visit" id="visit">
+    <div class="visit__content">
+      <p class="label">FIND US</p>
+      <h2>Your chair is waiting.</h2>
+
+      <div class="visit__info">
+        <div class="visit__block">
+          <p class="visit__block-label">LOCATION</p>
+          <p>Sector 20C, Chandigarh</p>
+          <a href="tel:+447700900182" class="visit__tel">+44 7700 900 182</a>
+          <p class="visit__note">Demo address — not a real café.</p>
+        </div>
+        <div class="visit__block">
+          <p class="visit__block-label">OPENING HOURS</p>
+          <table class="hours-table">
+            <tr><td>Monday — Friday</td><td>08:00 — 22:00</td></tr>
+            <tr><td>Saturday</td><td>08:00 — 23:00</td></tr>
+            <tr><td>Sunday</td><td>09:00 — 21:00</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="visit__map">
+      <div class="map-wrapper">
+        <iframe
+          title="The Brew House — Sector 20C, Chandigarh"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=76.7634%2C30.7131%2C76.7934%2C30.7231&layer=mapnik&marker=30.718107%2C76.778441"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+        <a href="https://www.google.com/maps?q=30.718107,76.778441" target="_blank" rel="noopener" class="map-open">OPEN IN GOOGLE MAPS ↗</a>
+        <p class="map-note">Sector 20C, Chandigarh · Demo location</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       08 · CTA BANNER
+  ═══════════════════════════════════ -->
+  <section class="cta-banner">
+    <div class="cta-banner__inner">
+      <div>
+        <p class="label label--light">COME IN TODAY</p>
+        <h2>Life is too short<br>for bad coffee.</h2>
+      </div>
+      <div class="cta-banner__btns">
+        <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="btn btn--amber btn--lg">📱 Order on WhatsApp</a>
+        <a href="tel:+447700900182" class="btn btn--outline-light btn--lg">📞 Call Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="footer__logo-name">THE BREW <em>House</em></span>
+          <span class="footer__logo-sub">Specialty Coffee · Chandigarh</span>
+        </div>
+        <p class="footer__about">The Brew House is a specialty café offering great coffee, fresh food, and a space that feels like home. A fictional demo website concept.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="https://wa.me/447700900182" aria-label="WhatsApp">📱</a>
+          <a href="#" aria-label="Google">G</a>
+        </div>
+      </div>
+
+      <div class="footer__nav">
+        <p class="footer__heading">QUICK LINKS</p>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#menu">Menu</a>
+        <a href="#packages">Packages</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit Us</a>
+      </div>
+
+      <div class="footer__hours">
+        <p class="footer__heading">WORKING HOURS</p>
+        <table class="footer__table">
+          <tr><td>Monday</td><td>08:00 AM – 10:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>08:00 AM – 10:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>08:00 AM – 10:00 PM</td></tr>
+          <tr><td>Thursday</td><td>08:00 AM – 10:00 PM</td></tr>
+          <tr><td>Friday</td><td>08:00 AM – 10:00 PM</td></tr>
+          <tr><td>Saturday</td><td>08:00 AM – 11:00 PM</td></tr>
+          <tr><td>Sunday</td><td>09:00 AM – 09:00 PM</td></tr>
+        </table>
+      </div>
+
+      <div class="footer__contact">
+        <p class="footer__heading">CONTACT INFO</p>
+        <p>📞 +44 7700 900 182</p>
+        <p>📞 +44 7700 900 183</p>
+        <p>✉️ hello@brewhouse.example</p>
+        <p>📍 Sector 20C, Chandigarh</p>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <p>© 2024 The Brew House. Fictitious name. For demonstration only.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/447700900182" target="_blank" rel="noopener" class="float-wa" aria-label="Chat on WhatsApp">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
